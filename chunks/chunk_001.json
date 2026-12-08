@@ -1,6 +1,272 @@
 {
-  "version": 11,
+  "version": 49,
   "clips": [
+    {
+      "id": "nLtzxts8UU8",
+      "url": "https://youtube.com/shorts/nLtzxts8UU8",
+      "title": "تذكير الصباح بقيمة العمر ومراقبة الجوارح السبعة",
+      "speaker": "الشيخ سمير مصطفى",
+      "category": "تزكية"
+    },
+    {
+      "id": "2CbfZcVYLL8",
+      "url": "https://youtube.com/shorts/2CbfZcVYLL8",
+      "title": "لا بركة في عمل يلهي عن الصلاة وفضل الصلاة على وقتها",
+      "speaker": "د. هشام عصمت",
+      "category": "تزكية"
+    },
+    {
+      "id": "wCbjT_aWUjM",
+      "url": "https://youtube.com/shorts/wCbjT_aWUjM",
+      "title": "الأخذ بالأسباب حتى النهاية وربط النبي ﷺ للبراق في الإسراء والمعراج",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "2BK68lUh6vc",
+      "url": "https://youtube.com/shorts/2BK68lUh6vc",
+      "title": "فضل إتقان العمل في الإسلام: إذا كفّن أحدكم أخاه فليحسن كفنه",
+      "speaker": "د. هشام عصمت",
+      "category": "تزكية"
+    },
+    {
+      "id": "xfQfFvlBefI",
+      "url": "https://youtube.com/shorts/xfQfFvlBefI",
+      "title": "التحذير من كثرة النوم والشبع وأثرهما على القلب والعقل والاجتهاد",
+      "speaker": "د. هشام عصمت",
+      "category": "تزكية"
+    },
+    {
+      "id": "Be1WHrw9UwI",
+      "url": "https://youtube.com/shorts/Be1WHrw9UwI",
+      "title": "المرء مع من أحب وفضل المتحابين في جلال الله يوم القيامة",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "SKFhfkJ8JE4",
+      "url": "https://youtube.com/shorts/SKFhfkJ8JE4",
+      "title": "تأثير القرآن وسجود المشركين عند سماع سورة النجم وإشاعة إسلام قريش",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "8qG4cs0AG70",
+      "url": "https://youtube.com/shorts/8qG4cs0AG70",
+      "title": "عزة الصحابي عثمان بن مظعون ورده جوار الوليد بن المغيرة طلباً لجوار الله",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "iJ9dTtDMYxw",
+      "url": "https://youtube.com/shorts/iJ9dTtDMYxw",
+      "title": "حلم النبي ﷺ وعفوه يوم الطائف: لعل الله يخرج من أصلابهم من يوحده",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "BOyETJSKQMM",
+      "url": "https://youtube.com/shorts/BOyETJSKQMM",
+      "title": "حب النبي ﷺ وتقديمه على النفس وشوقه لإخوانه الذين لم يروه",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "D-D6O8utlBM",
+      "url": "https://youtube.com/shorts/D-D6O8utlBM",
+      "title": "مقتطفات من تواضع النبي ﷺ ورحمته بأمته وصحابته",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "bSwLgu9gDyM",
+      "url": "https://youtube.com/shorts/bSwLgu9gDyM",
+      "title": "جود النبي ﷺ وكرمه في قصة البردة: كان لا يرد سائلاً قط",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "qGzFdCdll7E",
+      "url": "https://youtube.com/shorts/qGzFdCdll7E",
+      "title": "حب الصحابي سواد للنبي ﷺ يوم بدر: أردت أن يكون آخر عهدي أن يلامس جسدي جسدك",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "IFV4E_28VLE",
+      "url": "https://youtube.com/shorts/IFV4E_28VLE",
+      "title": "قصة الصحابي ثوبان وبشرى النبي ﷺ: المرء مع من أحب",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "t9l5HyzD2FY",
+      "url": "https://youtube.com/shorts/t9l5HyzD2FY",
+      "title": "حكمة النبي ﷺ ورفقه في إقناع الشاب المستأذن في الزنا والدعاء له",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "lh0yBDw-Wh8",
+      "url": "https://youtube.com/shorts/lh0yBDw-Wh8",
+      "title": "رحمة النبي ﷺ وحكمته في التعامل مع الأعرابي الذي بال في المسجد",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "fadZIjWni2I",
+      "url": "https://youtube.com/shorts/fadZIjWni2I",
+      "title": "تواضع النبي ﷺ وملاطفته للصحابي زاهر: أنت عند الله غالٍ",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "omLOrF2MM1E",
+      "url": "https://youtube.com/shorts/omLOrF2MM1E",
+      "title": "حصار شعب أبي طالب وصبر النبي ﷺ والصحابة ومعجزة أكل الأرضة للصحيفة",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "P5njgTkl40c",
+      "url": "https://youtube.com/shorts/P5njgTkl40c",
+      "title": "وصف وجه النبي ﷺ ونوره في روايات الصحابة وإسلام عبد الله بن سلام",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "ZA8aTrjVPBY",
+      "url": "https://youtube.com/shorts/ZA8aTrjVPBY",
+      "title": "حب النبي ﷺ لأمته وبشرى الله له: إنا سنرضيك في أمتك ولا نسوءك",
+      "speaker": "د. هشام عصمت",
+      "category": "سيرة"
+    },
+    {
+      "id": "lSCzljQgt6U",
+      "url": "https://youtube.com/shorts/lSCzljQgt6U",
+      "title": "أبشر أنا عملك الصالح: ثمرة العمل الصالح في القبر ويوم القيامة",
+      "speaker": "الشيخ سمير مصطفى",
+      "category": "رقائق"
+    },
+    {
+      "id": "vaY-bfO0ka0",
+      "url": "https://youtube.com/shorts/vaY-bfO0ka0",
+      "title": "دعاء بالنجاة من ثقل الأفكار وحسن التدبير",
+      "speaker": "مسلم",
+      "category": "دعاء"
+    },
+    {
+      "id": "mtpAhnAnAlg",
+      "url": "https://youtube.com/shorts/mtpAhnAnAlg",
+      "title": "عظمة الله وقدرته في حديث الحبر وآية وما قدروا الله حق قدره",
+      "speaker": "الداعية أحمد العربي",
+      "category": "عقيدة"
+    },
+    {
+      "id": "-1APXYlXgKk",
+      "url": "https://youtube.com/shorts/-1APXYlXgKk",
+      "title": "لذة القرب من الله والأنس بطاعته في الشباب",
+      "speaker": "الداعية أحمد العربي",
+      "category": "تزكية"
+    },
+    {
+      "id": "8jlOpkjCNzM",
+      "url": "https://youtube.com/shorts/8jlOpkjCNzM",
+      "title": "أثر تلاوة القرآن وتدبره في زيادة الإيمان",
+      "speaker": "الداعية أحمد العربي",
+      "category": "تدبّر"
+    },
+    {
+      "id": "xVlAhK1tdGM",
+      "url": "https://youtube.com/shorts/xVlAhK1tdGM",
+      "title": "الرجاء في الله واللجوء إليه عند الشدائد",
+      "speaker": "الداعية أحمد العربي",
+      "category": "دعاء"
+    },
+    {
+      "id": "ZFXEXTRhOTQ",
+      "url": "https://youtube.com/shorts/ZFXEXTRhOTQ",
+      "title": "تأملات في دعاء اللهم أنت أحق من ذكر وأحق من عبد",
+      "speaker": "الداعية أحمد العربي",
+      "category": "دعاء"
+    },
+    {
+      "id": "EECAhIJLmb8",
+      "url": "https://youtube.com/shorts/EECAhIJLmb8",
+      "title": "تواضع عمر بن الخطاب وخوفه من الله عند الموت",
+      "speaker": "الداعية أحمد العربي",
+      "category": "سيرة"
+    },
+    {
+      "id": "zL3v2r2pdJ0",
+      "url": "https://youtube.com/shorts/zL3v2r2pdJ0",
+      "title": "نجاتك في صمتك",
+      "speaker": "الشيخ أمجد سمير",
+      "category": "تزكية"
+    },
+    {
+      "id": "GAGEAuWlZpI",
+      "url": "https://youtube.com/shorts/GAGEAuWlZpI",
+      "title": "المبادرة بالقول الطيب وتقدير قيمة الأحبة قبل فوات الأوان",
+      "speaker": "مسلم",
+      "category": "رقائق"
+    },
+    {
+      "id": "Hpq3cI_v8HI",
+      "url": "https://youtube.com/shorts/Hpq3cI_v8HI",
+      "title": "حكمة الله في زوال المتعلقات ليبقى القلب معلقاً بالله",
+      "speaker": "الشيخ أمجد سمير",
+      "category": "تزكية"
+    },
+    {
+      "id": "mhOwG60IsUI",
+      "url": "https://youtube.com/shorts/mhOwG60IsUI",
+      "title": "لا يكلف الله نفساً إلا وسعها في الابتلاء",
+      "speaker": "الشيخ أمجد سمير",
+      "category": "تزكية"
+    },
+    {
+      "id": "DYZmLGVvioM",
+      "url": "https://youtube.com/shorts/DYZmLGVvioM",
+      "title": "الذين صبروا وعلى ربهم يتوكلون من سورة العنكبوت",
+      "speaker": "القارئ عبدالرحمن مسعد",
+      "category": "تلاوات"
+    },
+    {
+      "id": "OAucJCyUs74",
+      "url": "https://youtube.com/shorts/OAucJCyUs74",
+      "title": "أفأنت تهدي العمي ولو كانوا لا يبصرون من سورة يونس",
+      "speaker": "القارئ عبدالرحمن مسعد",
+      "category": "تلاوات"
+    },
+    {
+      "id": "QaBk7fELWEk",
+      "url": "https://youtube.com/shorts/QaBk7fELWEk",
+      "title": "قال لا تخافا إنني معكما أسمع وأرى من سورة طه",
+      "speaker": "القارئ محمد ديبيروف",
+      "category": "تلاوات"
+    },
+    {
+      "id": "3MCl-I07ikA",
+      "url": "https://youtube.com/shorts/3MCl-I07ikA",
+      "title": "واصبر فإن الله لا يضيع أجر المحسنين من سورة هود",
+      "speaker": "القارئ إسلام صبحي",
+      "category": "تلاوات"
+    },
+    {
+      "id": "KMdOamLzU3k",
+      "url": "https://youtube.com/shorts/KMdOamLzU3k",
+      "title": "آية الكرسي من سورة البقرة",
+      "speaker": "القارئ إسلام صبحي",
+      "category": "تلاوات"
+    },
+    {
+      "id": "PAqNWz7UPwI",
+      "url": "https://youtube.com/shorts/PAqNWz7UPwI",
+      "title": "عدم التعلق بالدنيا والرضا بما قسم الله",
+      "speaker": "امجد سمير",
+      "category": "تزكية"
+    },
     {
       "id": "rsobGnaBt84",
       "url": "https://youtube.com/shorts/rsobGnaBt84",
